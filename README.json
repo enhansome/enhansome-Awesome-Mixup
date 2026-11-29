@@ -46,7 +46,7 @@
                         "open_issues": 7,
                         "owner": "google-research",
                         "repo": "augmix",
-                        "stars": 993,
+                        "stars": 994,
                         "topics": []
                       },
                       "first_seen": "2026-08-29T02:28:29.002Z"
@@ -527,7 +527,7 @@
                         "open_issues": 10,
                         "owner": "KaiyangZhou",
                         "repo": "mixstyle-release",
-                        "stars": 338,
+                        "stars": 339,
                         "topics": [
                           "domain-generalization",
                           "feature-statistics",
@@ -613,7 +613,7 @@
                         "open_issues": 7,
                         "owner": "google-research",
                         "repo": "augmix",
-                        "stars": 993,
+                        "stars": 994,
                         "topics": []
                       },
                       "first_seen": "2026-08-29T02:28:29.002Z"
@@ -1113,7 +1113,7 @@
                     "open_issues": 77,
                     "owner": "google",
                     "repo": "edward2",
-                    "stars": 716,
+                    "stars": 717,
                     "topics": [
                       "bayesian-methods",
                       "data-science",
@@ -1990,10 +1990,10 @@
                 "language": "Jupyter Notebook",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T16:02:30Z",
-                "open_issues": 2023,
+                "open_issues": 2024,
                 "owner": "google-research",
                 "repo": "google-research",
-                "stars": 39567,
+                "stars": 39577,
                 "topics": [
                   "ai",
                   "machine-learning",
@@ -2160,7 +2160,7 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-09-01T10:43:37Z",
-                "open_issues": 35,
+                "open_issues": 36,
                 "owner": "torch-uncertainty",
                 "repo": "torch-uncertainty",
                 "stars": 535,
@@ -2780,7 +2780,7 @@
                 "open_issues": 2,
                 "owner": "amazon-science",
                 "repo": "mix-generation",
-                "stars": 126,
+                "stars": 125,
                 "topics": [
                   "data-augmentation",
                   "data-efficiency",
@@ -3533,7 +3533,7 @@
                 "open_issues": 3,
                 "owner": "yashvarpatel",
                 "repo": "RecallatK_surrogate",
-                "stars": 66,
+                "stars": 67,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:28:29.002Z"
@@ -3880,7 +3880,7 @@
             "open_issues": 34,
             "owner": "zalandoresearch",
             "repo": "fashion-mnist",
-            "stars": 12904,
+            "stars": 12905,
             "topics": [
               "benchmark",
               "computer-vision",
@@ -4211,7 +4211,7 @@
             "open_issues": 0,
             "owner": "AgaMiko",
             "repo": "data-augmentation-review",
-            "stars": 1636,
+            "stars": 1635,
             "topics": [
               "audio-augmentation",
               "augmentation-policies",
@@ -4368,7 +4368,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T02:14:01.428Z",
+    "last_updated": "2026-11-29T00:50:51.985Z",
     "original_repository_info": {
       "archived": false,
       "description": "[Survey] Awesome List of Mixup Augmentation and Beyond (https://arxiv.org/abs/2409.05202)",

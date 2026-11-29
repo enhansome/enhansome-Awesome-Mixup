@@ -147,7 +147,7 @@ class="center">
 * **AugMix: A Simple Data Processing Method to Improve Robustness and Uncertainty**<br>
   *Dan Hendrycks, Norman Mu, Ekin D. Cubuk, Barret Zoph, Justin Gilmer, Balaji Lakshminarayanan*<br>
   ICLR'2020 \[[Paper](https://arxiv.org/abs/1912.02781)]
-  \[[Code](https://github.com/google-research/augmix) ⭐ 993 | 🐛 7 | 🌐 Python | 📅 2026-07-17]
+  \[[Code](https://github.com/google-research/augmix) ⭐ 994 | 🐛 7 | 🌐 Python | 📅 2026-07-17]
    <details close>
    <summary>AugMix Framework</summary>
    <p align="center"><img width="50%" src="https://user-images.githubusercontent.com/44519745/204567137-f71b0437-9267-4f99-b7dc-911ffa4f8b73.png" /></p>
@@ -425,7 +425,7 @@ class="center">
 * **Domain Generalization with MixStyle**<br>
   *Kaiyang Zhou, Yongxin Yang, Yu Qiao, Tao Xiang*<br>
   ICLR'2021 \[[Paper](https://openreview.net/forum?id=6xHJ37MVxxp)]
-  \[[Code](https://github.com/KaiyangZhou/mixstyle-release) ⭐ 338 | 🐛 10 | 🌐 Python | 📅 2022-10-06]
+  \[[Code](https://github.com/KaiyangZhou/mixstyle-release) ⭐ 339 | 🐛 10 | 🌐 Python | 📅 2022-10-06]
    <details close>
    <summary>MixStyle Framework</summary>
    <p align="center"><img width="50%" src="https://user-images.githubusercontent.com/44519745/204568994-eb45528e-e83b-4ac5-bed9-642da987ec89.png" /></p>
@@ -466,7 +466,7 @@ class="center">
 * **Where to Cut and Paste: Data Regularization with Selective Features**<br>
   *Jiyeon Kim, Ik-Hee Shin, Jong-Ryul, Lee, Yong-Ju Lee*<br>
   ICTC'2020 \[[Paper](https://ieeexplore.ieee.org/abstract/document/9289404)]
-  \[[Code](https://github.com/google-research/augmix) ⭐ 993 | 🐛 7 | 🌐 Python | 📅 2026-07-17]
+  \[[Code](https://github.com/google-research/augmix) ⭐ 994 | 🐛 7 | 🌐 Python | 📅 2026-07-17]
    <details close>
    <summary>FocusMix Framework</summary>
    <p align="center"><img width="50%" src="https://user-images.githubusercontent.com/44519745/204567137-f71b0437-9267-4f99-b7dc-911ffa4f8b73.png" /></p>
@@ -712,7 +712,7 @@ class="center">
 * **Combining Ensembles and Data Augmentation can Harm your Calibration**<br>
   *Yeming Wen, Ghassen Jerfel, Rafael Muller, Michael W. Dusenberry, Jasper Snoek, Balaji Lakshminarayanan, Dustin Tran*<br>
   ICLR'2021 \[[Paper](https://arxiv.org/abs/2010.09875)]
-  \[[Code](https://github.com/google/edward2/tree/main/experimental/marginalization_mixup) ⭐ 716 | 🐛 77 | 🌐 Jupyter Notebook | 📅 2026-10-05]
+  \[[Code](https://github.com/google/edward2/tree/main/experimental/marginalization_mixup) ⭐ 717 | 🐛 77 | 🌐 Jupyter Notebook | 📅 2026-10-05]
    <details close>
    <summary>CAMix Framework</summary>
    <p align="center"><img width="50%" src="https://user-images.githubusercontent.com/44519745/204577092-06b2c74a-47cc-44f5-8423-9f37b1d0cbdc.png" /></p>
@@ -1205,7 +1205,7 @@ class="center">
 * **Milking CowMask for Semi-Supervised Image Classification**<br>
   *Geoff French, Avital Oliver, Tim Salimans*<br>
   NIPS'2020 \[[Paper](https://arxiv.org/abs/2003.12022)]
-  \[[Code](https://github.com/google-research/google-research/tree/master/milking_cowmask) ⭐ 39,567 | 🐛 2,023 | 🌐 Jupyter Notebook | 📅 2026-11-27]
+  \[[Code](https://github.com/google-research/google-research/tree/master/milking_cowmask) ⭐ 39,577 | 🐛 2,024 | 🌐 Jupyter Notebook | 📅 2026-11-27]
    <details close>
    <summary>CowMask Framework</summary>
     <p align="center"><img width="50%" src="https://github.com/user-attachments/assets/aa05ab9c-107e-4c3f-bec0-d93ddcd54bb1" /></p>
@@ -1297,7 +1297,7 @@ class="center">
 * **Tailoring Mixup to Data using Kernel Warping functions**<br>
   *Quentin Bouniot, Pavlo Mozharovskyi, Florence d'Alché-Buc*<br>
   arXiv'2023 \[[Paper](https://arxiv.org/abs/2311.01434)]
-  \[[Code](https://github.com/ENSTA-U2IS/torch-uncertainty) ⭐ 535 | 🐛 35 | 🌐 Python | 📅 2026-09-01]
+  \[[Code](https://github.com/ENSTA-U2IS/torch-uncertainty) ⭐ 535 | 🐛 36 | 🌐 Python | 📅 2026-09-01]
    <details close>
    <summary>Warped Mixup Framework</summary>
    <p align="center"><img width="50%" src="https://github.com/user-attachments/assets/061f5f2b-ff56-415b-9f58-68e895fdad3f" /></p>
@@ -1652,7 +1652,7 @@ class="center">
 * **MixGen: A New Multi-Modal Data Augmentation**<br>
   *Xiaoshuai Hao, Yi Zhu, Srikar Appalaraju, Aston Zhang, Wanqian Zhang, Bo Li, Mu Li*<br>
   arXiv'2023 \[[Paper](https://arxiv.org/abs/2206.08358)]
-  \[[Code](https://github.com/amazon-research/mix-generation) ⭐ 126 | 🐛 2 | 🌐 Python | 📅 2023-01-09]
+  \[[Code](https://github.com/amazon-research/mix-generation) ⭐ 125 | 🐛 2 | 🌐 Python | 📅 2023-01-09]
 
 * **Enhance image classification via inter-class image mixup with diffusion model**<br>
   *Efthymios Georgiou, Yannis Avrithis, Alexandros Potamianos*<br>
@@ -1875,7 +1875,7 @@ class="center">
 * **Recall\@k Surrogate Loss with Large Batches and Similarity Mixup**<br>
   *Yash Patel, Giorgos Tolias, Jiri Matas*<br>
   CVPR'2022 \[[Paper](https://arxiv.org/abs/2108.11179)]
-  \[[Code](https://github.com/yash0307/RecallatK_surrogate) ⭐ 66 | 🐛 3 | 🌐 Python | 📅 2024-11-04]
+  \[[Code](https://github.com/yash0307/RecallatK_surrogate) ⭐ 67 | 🐛 3 | 🌐 Python | 📅 2024-11-04]
 
 * **Robust Image Denoising through Adversarial Frequency Mixup**<br>
   *Donghun Ryou, Inju Ha, Hyewon Yoo, Dongwan Kim, Bohyung Han*<br>
@@ -2129,7 +2129,7 @@ class="center">
 |      Dataset      |       Type      |    Label   |               Task               | Total data number |                                                          Link                                                         |
 | :---------------: | :-------------: | :--------: | :------------------------------: | :---------------: | :-------------------------------------------------------------------------------------------------------------------: |
 |       MINIST      |      Image      |     10     |          Classification          |       70,000      |                                      [MINIST](https://yann.lecun.com/exdb/mnist/)                                     |
-|   Fashion-MNIST   |      Image      |     10     |          Classification          |       70,000      |   [Fashion-MINIST](https://github.com/zalandoresearch/fashion-mnist) ⭐ 12,904 \| 🐛 34 \| 🌐 Python \| 📅 2022-06-13  |
+|   Fashion-MNIST   |      Image      |     10     |          Classification          |       70,000      |   [Fashion-MINIST](https://github.com/zalandoresearch/fashion-mnist) ⭐ 12,905 \| 🐛 34 \| 🌐 Python \| 📅 2022-06-13  |
 |      CIFAR10      |      Image      |     10     |          Classification          |       60,000      |                                 [CIFAR10](https://www.cs.toronto.edu/~kriz/cifar.html)                                |
 |      CIFAR100     |      Image      |     100    |          Classification          |       60,000      |                                [CIFAR100](https://www.cs.toronto.edu/~kriz/cifar.html)                                |
 |        SVHN       |      Image      |     10     |          Classification          |      630,420      |                                    [SVHN](http://ufldl.stanford.edu/housenumbers/)                                    |
@@ -2227,11 +2227,11 @@ This project is released under the [Apache 2.0 license](LICENSE).
 
 ## Acknowledgement
 
-This repository is built using the [OpenMixup](https://github.com/Westlake-AI/openmixup) ⭐ 657 | 🐛 7 | 🌐 Python | 📅 2025-10-15 library and [Awesome README](https://github.com/matiassingers/awesome-readme) ⭐ 21,780 | 🐛 1 | 📅 2026-11-23 repository.
+This repository is built using the [OpenMixup](https://github.com/Westlake-AI/openmixup) ⭐ 657 | 🐛 7 | 🌐 Python | 📅 2025-10-15 library and [Awesome README](https://github.com/matiassingers/awesome-readme) ⭐ 21,782 | 🐛 1 | 📅 2026-11-23 repository.
 
 ## Related Project
 
-* [data-augmentation-review](https://github.com/AgaMiko/data-augmentation-review) ⭐ 1,636 | 🐛 0 | 📅 2026-11-03: List of useful data augmentation resources.
+* [data-augmentation-review](https://github.com/AgaMiko/data-augmentation-review) ⭐ 1,635 | 🐛 0 | 📅 2026-11-03: List of useful data augmentation resources.
 * [OpenMixup](https://github.com/Westlake-AI/openmixup) ⭐ 657 | 🐛 7 | 🌐 Python | 📅 2025-10-15: CAIRI Supervised, Semi- and Self-Supervised Visual Representation Learning Toolbox and Benchmark.
 * [awesome-mixed-sample-data-augmentation](https://github.com/JasonZhang156/awesome-mixed-sample-data-augmentation) ⭐ 128 | 🐛 0 | 📅 2020-05-07: A collection of awesome things about mixed sample data augmentation.
 * [Awesome-Mix](https://github.com/ChengtaiCao/Awesome-Mix) ⭐ 73 | 🐛 1 | 📅 2022-12-23: An awesome list of papers for `A Survey of Mix-based Data Augmentation: Taxonomy, Methods, Applications, and Explainability, we categorize them based on our proposed taxonomy`.
@@ -2241,4 +2241,4 @@ This repository is built using the [OpenMixup](https://github.com/Westlake-AI/op
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
