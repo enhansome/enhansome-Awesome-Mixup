@@ -712,7 +712,7 @@ class="center">
 * **Combining Ensembles and Data Augmentation can Harm your Calibration**<br>
   *Yeming Wen, Ghassen Jerfel, Rafael Muller, Michael W. Dusenberry, Jasper Snoek, Balaji Lakshminarayanan, Dustin Tran*<br>
   ICLR'2021 \[[Paper](https://arxiv.org/abs/2010.09875)]
-  \[[Code](https://github.com/google/edward2/tree/main/experimental/marginalization_mixup) ⭐ 717 | 🐛 77 | 🌐 Jupyter Notebook | 📅 2026-10-05]
+  \[[Code](https://github.com/google/edward2/tree/main/experimental/marginalization_mixup) ⭐ 718 | 🐛 77 | 🌐 Jupyter Notebook | 📅 2026-10-05]
    <details close>
    <summary>CAMix Framework</summary>
    <p align="center"><img width="50%" src="https://user-images.githubusercontent.com/44519745/204577092-06b2c74a-47cc-44f5-8423-9f37b1d0cbdc.png" /></p>
@@ -1205,7 +1205,7 @@ class="center">
 * **Milking CowMask for Semi-Supervised Image Classification**<br>
   *Geoff French, Avital Oliver, Tim Salimans*<br>
   NIPS'2020 \[[Paper](https://arxiv.org/abs/2003.12022)]
-  \[[Code](https://github.com/google-research/google-research/tree/master/milking_cowmask) ⭐ 39,615 | 🐛 2,026 | 🌐 Jupyter Notebook | 📅 2026-11-30]
+  \[[Code](https://github.com/google-research/google-research/tree/master/milking_cowmask) ⭐ 39,629 | 🐛 2,026 | 🌐 Jupyter Notebook | 📅 2026-12-02]
    <details close>
    <summary>CowMask Framework</summary>
     <p align="center"><img width="50%" src="https://github.com/user-attachments/assets/aa05ab9c-107e-4c3f-bec0-d93ddcd54bb1" /></p>
@@ -1880,7 +1880,7 @@ class="center">
 * **Robust Image Denoising through Adversarial Frequency Mixup**<br>
   *Donghun Ryou, Inju Ha, Hyewon Yoo, Dongwan Kim, Bohyung Han*<br>
   CVPR'2024 \[[Paper](https://openaccess.thecvf.com/content/CVPR2024/papers/Ryou_Robust_Image_Denoising_through_Adversarial_Frequency_Mixup_CVPR_2024_paper.pdf)]
-  \[[Code](https://github.com/dhryougit/AFM) ⭐ 53 | 🐛 5 | 🌐 Python | 📅 2024-11-12]
+  \[[Code](https://github.com/dhryougit/AFM) ⭐ 54 | 🐛 5 | 🌐 Python | 📅 2024-11-12]
 
 * **It Takes Two to Tango: Mixup for Deep Metric Learning**<br>
   *Shashanka Venkataramanan, Bill Psomas, Ewa Kijak, Laurent Amsaleg, Konstantinos Karantzalos, Yannis Avrithis*<br>
@@ -2129,7 +2129,7 @@ class="center">
 |      Dataset      |       Type      |    Label   |               Task               | Total data number |                                                          Link                                                         |
 | :---------------: | :-------------: | :--------: | :------------------------------: | :---------------: | :-------------------------------------------------------------------------------------------------------------------: |
 |       MINIST      |      Image      |     10     |          Classification          |       70,000      |                                      [MINIST](https://yann.lecun.com/exdb/mnist/)                                     |
-|   Fashion-MNIST   |      Image      |     10     |          Classification          |       70,000      |   [Fashion-MINIST](https://github.com/zalandoresearch/fashion-mnist) ⭐ 12,911 \| 🐛 35 \| 🌐 Python \| 📅 2022-06-13  |
+|   Fashion-MNIST   |      Image      |     10     |          Classification          |       70,000      |   [Fashion-MINIST](https://github.com/zalandoresearch/fashion-mnist) ⭐ 12,909 \| 🐛 35 \| 🌐 Python \| 📅 2022-06-13  |
 |      CIFAR10      |      Image      |     10     |          Classification          |       60,000      |                                 [CIFAR10](https://www.cs.toronto.edu/~kriz/cifar.html)                                |
 |      CIFAR100     |      Image      |     100    |          Classification          |       60,000      |                                [CIFAR100](https://www.cs.toronto.edu/~kriz/cifar.html)                                |
 |        SVHN       |      Image      |     10     |          Classification          |      630,420      |                                    [SVHN](http://ufldl.stanford.edu/housenumbers/)                                    |
@@ -2149,7 +2149,7 @@ class="center">
 |      CIFAR-C      |      Image      |   10,100   |     Corruption Classification    |       60,000      |           [CIFAR-C](https://github.com/hendrycks/robustness/) ⭐ 1,175 \| 🐛 12 \| 🌐 Python \| 📅 2022-08-24          |
 |      CIFAR-LT     |      Image      |   10,100   |     Long-tail Classification     |       60,000      |          [CIFAR-LT](https://github.com/hendrycks/robustness/) ⭐ 1,175 \| 🐛 12 \| 🌐 Python \| 📅 2022-08-24          |
 |   ImageNet-1K-C   |      Image      |    1,000   |     Corruption Classification    |     1,431,167     |        [ImageNet-1K-C](https://github.com/hendrycks/robustness/) ⭐ 1,175 \| 🐛 12 \| 🌐 Python \| 📅 2022-08-24       |
-|     ImageNet-A    |      Image      |     200    |          Classification          |       7,500       |      [ImageNet-A](https://github.com/hendrycks/natural-adv-examples) ⭐ 622 \| 🐛 7 \| 🌐 Python \| 📅 2024-03-23      |
+|     ImageNet-A    |      Image      |     200    |          Classification          |       7,500       |      [ImageNet-A](https://github.com/hendrycks/natural-adv-examples) ⭐ 623 \| 🐛 7 \| 🌐 Python \| 📅 2024-03-23      |
 |   Pascal VOC 102  |      Image      |     20     |         Object Detection         |       33,043      |                               [Pascal VOC 102](http://host.robots.ox.ac.uk/pascal/VOC/)                               |
 | MS-COCO Detection |      Image      |     91     |         Object Detection         |      164,062      |                              [MS-COCO Detection](https://cocodataset.org/detection-eval)                              |
 |      DSprites     |      Image      | 737,280\*6 |          Disentanglement         |      737,280      | [DSprites](https://github.com/google-deepmind/dsprites-dataset) ⭐ 542 \| 🐛 2 \| 🌐 Jupyter Notebook \| 📅 2021-01-03 |
@@ -2185,8 +2185,8 @@ class="center">
 |    Kinetics400    |      Video      |     400    |        Action Recognition        |      260,000      |                                        [Kinetics400](https://deepmind.google/)                                        |
 |      Airfoil      |     Tabular     |      -     |            Regression            |       1,503       |                         [Airfoil](https://archive.ics.uci.edu/dataset/291/airfoil+self+noise)                         |
 |        NO2        |     Tabular     |      -     |            Regression            |        500        |                    [NO2](https://drive.google.com/drive/folders/1pTRT7fA-hq6p1F7ZX5oJ0tg_I1RRG6OW)                    |
-|   Exchange-Rate   |    Timeseries   |      -     |            Regression            |       7,409       |       [Exchange-Rate](https://github.com/laiguokun/multivariate-time-series-data) ⭐ 897 \| 🐛 6 \| 📅 2017-04-09      |
-|    Electricity    |    Timeseries   |      -     |            Regression            |       26,113      |        [Electricity](https://github.com/laiguokun/multivariate-time-series-data) ⭐ 897 \| 🐛 6 \| 📅 2017-04-09       |
+|   Exchange-Rate   |    Timeseries   |      -     |            Regression            |       7,409       |       [Exchange-Rate](https://github.com/laiguokun/multivariate-time-series-data) ⭐ 898 \| 🐛 6 \| 📅 2017-04-09      |
+|    Electricity    |    Timeseries   |      -     |            Regression            |       26,113      |        [Electricity](https://github.com/laiguokun/multivariate-time-series-data) ⭐ 898 \| 🐛 6 \| 📅 2017-04-09       |
 
 <p align="right">(<a href="#top">back to top</a>)</p>
 
@@ -2227,7 +2227,7 @@ This project is released under the [Apache 2.0 license](LICENSE).
 
 ## Acknowledgement
 
-This repository is built using the [OpenMixup](https://github.com/Westlake-AI/openmixup) ⭐ 657 | 🐛 7 | 🌐 Python | 📅 2025-10-15 library and [Awesome README](https://github.com/matiassingers/awesome-readme) ⭐ 21,789 | 🐛 1 | 📅 2026-11-23 repository.
+This repository is built using the [OpenMixup](https://github.com/Westlake-AI/openmixup) ⭐ 657 | 🐛 7 | 🌐 Python | 📅 2025-10-15 library and [Awesome README](https://github.com/matiassingers/awesome-readme) ⭐ 21,796 | 🐛 1 | 📅 2026-11-23 repository.
 
 ## Related Project
 
@@ -2241,4 +2241,4 @@ This repository is built using the [OpenMixup](https://github.com/Westlake-AI/op
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._

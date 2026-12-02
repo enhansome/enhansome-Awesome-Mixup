@@ -1113,7 +1113,7 @@
                     "open_issues": 77,
                     "owner": "google",
                     "repo": "edward2",
-                    "stars": 717,
+                    "stars": 718,
                     "topics": [
                       "bayesian-methods",
                       "data-science",
@@ -1989,11 +1989,11 @@
                 "id": 151619717,
                 "language": "Jupyter Notebook",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T23:25:38Z",
+                "last_commit": "2026-12-02T11:08:00Z",
                 "open_issues": 2026,
                 "owner": "google-research",
                 "repo": "google-research",
-                "stars": 39615,
+                "stars": 39629,
                 "topics": [
                   "ai",
                   "machine-learning",
@@ -3554,7 +3554,7 @@
                 "open_issues": 5,
                 "owner": "dhryougit",
                 "repo": "AFM",
-                "stars": 53,
+                "stars": 54,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:28:29.002Z"
@@ -3880,7 +3880,7 @@
             "open_issues": 35,
             "owner": "zalandoresearch",
             "repo": "fashion-mnist",
-            "stars": 12911,
+            "stars": 12909,
             "topics": [
               "benchmark",
               "computer-vision",
@@ -4032,7 +4032,7 @@
             "open_issues": 7,
             "owner": "hendrycks",
             "repo": "natural-adv-examples",
-            "stars": 622,
+            "stars": 623,
             "topics": [
               "adversarial-attacks",
               "adversarial-example",
@@ -4163,7 +4163,7 @@
             "open_issues": 6,
             "owner": "laiguokun",
             "repo": "multivariate-time-series-data",
-            "stars": 897,
+            "stars": 898,
             "topics": []
           },
           "first_seen": "2026-08-29T02:28:29.002Z"
@@ -4184,7 +4184,7 @@
             "open_issues": 6,
             "owner": "laiguokun",
             "repo": "multivariate-time-series-data",
-            "stars": 897,
+            "stars": 898,
             "topics": []
           },
           "first_seen": "2026-08-29T02:28:29.002Z"
@@ -4368,7 +4368,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T09:07:03.448Z",
+    "last_updated": "2026-12-02T15:48:36.177Z",
     "original_repository_info": {
       "archived": false,
       "description": "[Survey] Awesome List of Mixup Augmentation and Beyond (https://arxiv.org/abs/2409.05202)",
